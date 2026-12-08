@@ -6,9 +6,9 @@
 
 | 档位 | 规则 | 覆盖 | 订阅地址 |
 | --- | ---: | --- | --- |
-| Lite | 5（3 推广、2 垃圾） | 带明确退订尾缀的促销、会员和贷款推销，明显博彩和冒充机构转账 | [复制 Lite 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-lite.sfsfilters) |
-| **Standard（默认推荐）** | 19（15 推广、4 垃圾） | 累加电商购物节、零售会员、银行及信用卡、网贷、房产装修、教培、保险、运营商、招聘兼职、推广链接，以及刷单和中奖诈骗 | [复制 Standard 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-standard.sfsfilters) |
-| Strict | 25（19 推广、6 垃圾） | 累加理财和隐晦额度营销、会员及奖品引流、贷款解冻费和索要密码或验证码的积分钓鱼 | [复制 Strict 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-strict.sfsfilters) |
+| Lite | 6（4 推广、2 垃圾） | 带明确退订尾缀的促销、会员、贷款及产品首发推销，明显博彩和冒充机构转账 | [复制 Lite 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-lite.sfsfilters) |
+| **Standard（默认推荐）** | 20（16 推广、4 垃圾） | 累加电商购物节、零售会员、银行及信用卡、网贷、房产装修、教培、保险、运营商、招聘兼职、推广链接，以及刷单和中奖诈骗 | [复制 Standard 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-standard.sfsfilters) |
+| Strict | 26（20 推广、6 垃圾） | 累加理财和隐晦额度营销、会员及奖品引流、贷款解冻费和索要密码或验证码的积分钓鱼 | [复制 Strict 链接](https://github.com/u4f4o4/cn-sms-filter-rules/releases/latest/download/cn-sms-strict.sfsfilters) |
 
 如特别重视陌生号码发来的业务通知，可以从 Lite 开始。档位逐级包含，切换时先停用旧档，再启用新档。
 

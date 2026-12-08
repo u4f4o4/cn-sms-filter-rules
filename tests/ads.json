@@ -28,6 +28,14 @@
     "body": "【示例金融】最高可借8万元，点击申请，退订请回复TD"
   },
   {
+    "rule": "launch-offer-opt-out",
+    "body": "【示例创作工具】新功能登场！联合首发低至9分钱每秒，赠送免费生成次数，点击 studio.example 立即开通，锁住首发价。拒收请回复R"
+  },
+  {
+    "rule": "launch-offer-opt-out",
+    "body": "【示例工作台】新品首发特惠，低至￥９.９元/月，立即订购。回复Ｔ退订。"
+  },
+  {
     "rule": "scam-task-deposit",
     "body": "刷单返利体验：先垫付一笔订单，任务结算退回。"
   },
