@@ -15,12 +15,12 @@
 ## 在 iPhone 添加订阅
 
 1. 从 App Store 安装或更新 Simply Filter SMS 至 4.0 或更新版本。打开 App，按首页的系统引导启用短信过滤。
-2. 较新的 iOS 在「设置 → App → 信息」下查找「未知发件人」或「未知与垃圾信息」。较早的 iOS 可在「设置 → 信息」下查找。打开「筛选未知发件人」，在「文本信息过滤」中选择 Simply Filter SMS 并确认。系统文案会随 iOS 版本变化。
+2. 在 iOS 26 或更新版本中，打开系统「信息」，轻点对话列表的「过滤 → 管理过滤」，打开「筛选未知发件人」，再回到「短信过滤器」启用 Simply Filter SMS。iOS 18 可在「设置 → App → 信息 → 未知与垃圾信息」中查找过滤选项，更早版本从「设置 → 信息」进入。
 3. 在上表长按一个档位的链接，选「拷贝链接」。打开 Simply Filter SMS，从首页「你的列表」进入「社区列表」，轻点「＋」与「通过 URL 订阅」，粘贴链接，轻点「预览」，再轻点「订阅」。返回列表确认该档位开关已打开。
 4. 可用 App 的「测试过滤器」检查两条示例。Standard 应把「【示例购】双十一大促开抢，叠加优惠券享好价。」归入推广，并让「【示例账户】本次登录验证码为 123456，5 分钟内有效。」通过。结果还会受到个人规则、智能过滤器、AI 和其他已启用列表的影响。
 5. 后续沿用同一地址。App 每个日历日首次打开时会尝试更新，社区列表页面下拉可主动刷新。后台刷新由 iOS 调度，更新暂时失败时 App 会继续使用已缓存规则。「过滤工具 → 导入过滤器」适用于一次性导入。
 
-[App Store 中国区](https://apps.apple.com/cn/app/simply-filter-sms/id1603222959) · [官方社区列表指南](https://adibendahan.github.io/SimplyFilterSMS-iOS/)
+[App Store 中国区](https://apps.apple.com/cn/app/simply-filter-sms/id1603222959) · [Apple 短信筛选指南](https://support.apple.com/zh-cn/guide/iphone/-iph203ab0be4/ios) · [官方社区列表指南](https://adibendahan.github.io/SimplyFilterSMS-iOS/)
 
 ## 误拦与排查
 
