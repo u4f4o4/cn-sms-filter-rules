@@ -1,0 +1,33 @@
+name: 规则反馈
+description: 报告误拦、漏拦或订阅问题
+title: "[规则反馈] "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        这是公开仓库。请用虚构占位内容替换真实姓名、号码、验证码、地址、订单号、账号、链接和追踪参数。请勿上传短信截图。示例链接可写为 https://sample.invalid/a。
+  - type: dropdown
+    id: issue
+    attributes:
+      label: 问题类型
+      options:
+        - 正常短信被分类
+        - 推广或垃圾短信漏过
+        - 分类结果不符
+        - 订阅或更新失败
+    validations:
+      required: true
+  - type: input
+    id: versions
+    attributes:
+      label: 规则档位、Simply Filter SMS 版本和 iOS 版本
+      placeholder: Standard，App 4.0.3，iOS 26.x
+    validations:
+      required: true
+  - type: textarea
+    id: sample
+    attributes:
+      label: 脱敏正文和实际、预期分类
+      description: 如号码形态有关，只写形态，例如 106 开头共 12 位。也可注明当时是否启用 AI、其他社区列表或个人规则。
+    validations:
+      required: true

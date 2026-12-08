@@ -1,0 +1,62 @@
+[
+  {
+    "id": "junk-before-promotion",
+    "sender": "106000000000",
+    "body": "真人博彩首存送彩金。【示例商城】全场满减，退订回T",
+    "expected": [
+      "junk",
+      "junk",
+      "junk"
+    ]
+  },
+  {
+    "id": "otp-bait-does-not-allow",
+    "sender": "106000000000",
+    "body": "【示例】验证码123456。恭喜您获得抽奖礼品，请先缴纳手续费。",
+    "expected": [
+      "allow",
+      "junk",
+      "junk"
+    ]
+  },
+  {
+    "id": "rendered-url-routes-only-with-context",
+    "sender": "106000000000",
+    "body": "【示例】积分即将清零，请输入支付密码：https://redeem.invalid/x",
+    "expected": [
+      "allow",
+      "allow",
+      "junk"
+    ]
+  },
+  {
+    "id": "embedded-code-does-not-match-opt-out",
+    "sender": "106000000000",
+    "body": "【示例】全场满减，退订回TEST",
+    "expected": [
+      "allow",
+      "allow",
+      "allow"
+    ]
+  },
+  {
+    "id": "newlines-chinese-fullwidth",
+    "sender": "106000000000",
+    "body": "【示例】会员专享折扣，\n回复ｎ　退订。",
+    "expected": [
+      "promotion",
+      "promotion",
+      "promotion"
+    ]
+  },
+  {
+    "id": "sender-cannot-decide",
+    "sender": "106000000000",
+    "body": "服务已开通，详见业务回执。",
+    "expected": [
+      "allow",
+      "allow",
+      "allow"
+    ]
+  }
+]

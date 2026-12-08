@@ -1,0 +1,65 @@
+name: Check rules and publish releases
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+    tags: ['v*']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    name: Swift compatibility and regressions
+    runs-on: macos-15
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - run: node scripts/build.mjs --check
+      - name: Decode and classify using Swift
+        run: |
+          swift --version
+          mkdir -p .build
+          swiftc tests/upstream/*.swift tests/main.swift -o .build/check-rules
+          .build/check-rules
+
+  release:
+    name: Publish verified subscriptions
+    if: github.event_name == 'push' && startsWith(github.ref, 'refs/tags/v')
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    concurrency:
+      group: publish-rules
+      cancel-in-progress: false
+    permissions:
+      contents: write
+    env:
+      GH_TOKEN: ${{ github.token }}
+      TAG: ${{ github.ref_name }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - name: Check release tag and notes
+        run: |
+          [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
+          git merge-base --is-ancestor HEAD origin/main
+          awk -v tag "$TAG" '/^## / { if (found) exit; if ($2 == tag) { found = 1; next } } found { print }' CHANGELOG.md > "${RUNNER_TEMP}/release-notes.md"
+          grep -q '[^[:space:]]' "${RUNNER_TEMP}/release-notes.md"
+      - name: Publish release assets
+        run: |
+          if ! gh release view "$TAG" >/dev/null 2>&1; then
+            gh release create "$TAG" dist/*.sfsfilters --verify-tag --title "$TAG" --notes-file "${RUNNER_TEMP}/release-notes.md"
+          fi
+      - name: Verify public downloads
+        run: |
+          for file in dist/*.sfsfilters; do
+            name="${file##*/}"
+            curl --fail --silent --show-error --location --retry 4 \
+              "https://github.com/${GITHUB_REPOSITORY}/releases/download/${TAG}/${name}" \
+              -o "${RUNNER_TEMP}/${name}"
+            cmp "$file" "${RUNNER_TEMP}/${name}"
+          done

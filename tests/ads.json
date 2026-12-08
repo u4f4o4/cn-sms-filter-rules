@@ -1,0 +1,110 @@
+[
+  {
+    "rule": "gambling-deposit",
+    "body": "【示例】真人博彩新用户首存送彩金，今日有效。"
+  },
+  {
+    "rule": "scam-safe-account",
+    "body": "【虚构通知】您涉嫌洗钱，请立即将资金转入指定安全账户以配合核查。"
+  },
+  {
+    "rule": "sale-opt-out",
+    "body": "【示例店铺】全场满减，今日开抢，退订回T"
+  },
+  {
+    "rule": "sale-opt-out",
+    "body": "【示例商城】双十一预售开场，回复Ｔ退订。"
+  },
+  {
+    "rule": "member-opt-out",
+    "body": "【示例商场】会员专享折扣，周末开始。拒收请回复R"
+  },
+  {
+    "rule": "member-opt-out",
+    "body": "【示例】会员福利券已发放，来店领券，回N退订。"
+  },
+  {
+    "rule": "loan-opt-out",
+    "body": "【示例金融】最高可借8万元，点击申请，退订请回复TD"
+  },
+  {
+    "rule": "scam-task-deposit",
+    "body": "刷单返利体验：先垫付一笔订单，任务结算退回。"
+  },
+  {
+    "rule": "scam-prize-fee",
+    "body": "恭喜您获得抽奖礼品，请先支付领奖手续费。"
+  },
+  {
+    "rule": "shop-festival",
+    "body": "【示例购】６１８大促开抢，叠加优惠券享好价。"
+  },
+  {
+    "rule": "member-coupon",
+    "body": "【示例】尊敬的会员，限时领取周末礼包，领券下单。"
+  },
+  {
+    "rule": "cashback-campaign",
+    "body": "【示例小馆】新店开业，全场低至五折，扫码领券。"
+  },
+  {
+    "rule": "card-pitch",
+    "body": "【示例金融】信用卡提额邀请已送达，立即申请。"
+  },
+  {
+    "rule": "loan-pitch",
+    "body": "【示例】您的专享借款额度8万元，首借享免息。"
+  },
+  {
+    "rule": "property-offer",
+    "body": "【示例楼盘】限量房源本周开放，预约看房享补贴。"
+  },
+  {
+    "rule": "renovation-offer",
+    "body": "【示例家装】全屋整装可免费量房，回复报名。"
+  },
+  {
+    "rule": "education-offer",
+    "body": "【示例课堂】编程体验营可免费报名，点击报名。"
+  },
+  {
+    "rule": "insurance-offer",
+    "body": "【示例保险】百万医疗险限时首月1元，点击投保。"
+  },
+  {
+    "rule": "carrier-pitch",
+    "body": "【示例通信】专属套餐前三个月半价，回复KT办理。"
+  },
+  {
+    "rule": "job-pitch-opt-out",
+    "body": "【示例平台】小时工招募，日薪200元，回ＴＤ退订"
+  },
+  {
+    "rule": "promo-link",
+    "body": "【示例店】点击下方领券 https://store.example/offer 下单立减。"
+  },
+  {
+    "rule": "scam-credit-unlock",
+    "body": "借款额度已冻结，请在放款前缴纳解冻费。"
+  },
+  {
+    "rule": "scam-points-card-link",
+    "body": "积分即将清零，请填写短信验证码后兑换：https://redeem.invalid/x"
+  },
+  {
+    "rule": "finance-invest",
+    "body": "【示例理财】新客理财限时加息，回复预约。"
+  },
+  {
+    "rule": "credit-soft",
+    "body": "【示例】您有一笔专享额度，回复1测额。"
+  },
+  {
+    "rule": "member-soft",
+    "body": "【示例店】老客回馈，限时领取专属券包。"
+  },
+  {
+    "rule": "prize-promo-link",
+    "body": "【示例店】恭喜您获得新客礼包，点击领取 https://store.example/gift"
+  }
+]
