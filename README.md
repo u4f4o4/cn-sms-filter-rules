@@ -45,5 +45,5 @@ swiftc tests/upstream/*.swift tests/main.swift -o .build/check-rules
 .build/check-rules
 ```
 
-- 向仓库推送主分支提交上的 `vX.Y.Z` 标签会自动发布。检查通过才创建 Release 和上传三个同名资产，随后公开下载并逐字节验证。保持资产名不变，用户即可继续使用原链接。修复线上规则时，修正源文件并发一个更高版本。
+- 向仓库推送主分支提交上的 `vX.Y.Z` 标签会自动发布。检查通过才创建 Release 和上传三个同名资产，随后公开下载并逐字节验证。若需重新发起发布，可在 Actions 手动运行工作流并填写已有标签。保持资产名不变，用户即可继续使用原链接。修复线上规则时，修正源文件并发一个更高版本。
 - 本项目源码及原创规则使用 MIT。测试中引用的 Simply Filter SMS 代码保留原作者许可。规则设计参考、订阅结构和兼容性边界见 [技术调研](docs/compatibility.md)。版本记录见 [CHANGELOG](CHANGELOG.md)。
