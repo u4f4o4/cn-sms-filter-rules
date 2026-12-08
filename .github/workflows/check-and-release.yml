@@ -16,7 +16,7 @@ jobs:
     runs-on: macos-15
     timeout-minutes: 12
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
       - run: node scripts/build.mjs --check
       - name: Decode and classify using Swift
         run: |
@@ -40,14 +40,14 @@ jobs:
       GH_TOKEN: ${{ github.token }}
       TAG: ${{ github.ref_name }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v6
         with:
           fetch-depth: 0
       - name: Check release tag and notes
         run: |
           [[ "$TAG" =~ ^v[0-9]+\.[0-9]+\.[0-9]+$ ]]
           git merge-base --is-ancestor HEAD origin/main
-          awk -v tag "$TAG" '/^## / { if (found) exit; if ($2 == tag) { found = 1; next } } found { print }' CHANGELOG.md > "${RUNNER_TEMP}/release-notes.md"
+          awk -v tag="$TAG" '/^## / { if (found) exit; if ($2 == tag) { found = 1; next } } found { print }' CHANGELOG.md > "${RUNNER_TEMP}/release-notes.md"
           grep -q '[^[:space:]]' "${RUNNER_TEMP}/release-notes.md"
       - name: Publish release assets
         run: |

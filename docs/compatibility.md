@@ -60,7 +60,7 @@ UTF-8 JSON 对象，扩展名采用 `.sfsfilters`。下表说明 4.0.3 正常解
 - 官方指南使用 GitHub `releases/latest/download/<文件名>.sfsfilters`。该 URL 跟随稳定 Release 的同名资产。固定版本 Release 地址与固定提交的 Raw 地址适合复查历史内容。从源码看，Raw 分支地址也符合 App 的 URL 接口，只要 GET 能取得有效文件，下载逻辑没有域名或内容类型白名单。实际连通性随网络而变化。项目以 Release 为对外订阅地址。
 - 检查过真实精选订阅 Simply Filter Rules v2.2.0 的 Release 文件，格式版本为 1，包含完整自定义 URL 元数据。该资产的项目说明明确支持 4.0+ 社区列表。历史文件中的 `forceClearBeforeImport` 与正则的 `case` 是实际兼容输入，本项目发布文件省略这些字段。
 
-[官方订阅指南](https://adibendahan.github.io/SimplyFilterSMS-iOS/) · [真实社区文件](https://github.com/ooqua/simply-filter-rules/releases/download/v2.2.0/simply.sfsfilters)
+[官方订阅指南](https://adibendahan.github.io/SimplyFilterSMS-iOS/) · [真实社区 Release 文件](https://github.com/ooqua/simply-filter-rules/releases/download/v2.2.0/simply.sfsfilters) · [公开 Standard Raw 文件](https://raw.githubusercontent.com/u4f4o4/cn-sms-filter-rules/main/dist/cn-sms-standard.sfsfilters)
 
 ## 调研来源与许可
 
